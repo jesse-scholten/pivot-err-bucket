@@ -1,0 +1,1 @@
+Given a CSV pivot file path, groups Apache error rows into key=value buckets and returns strict exit codes on bad input.
